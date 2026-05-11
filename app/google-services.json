@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125305879500",
+    "project_id": "pr20-moldovanov",
+    "storage_bucket": "pr20-moldovanov.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125305879500:android:4568875e8c1e91a1a4fb69",
+        "android_client_info": {
+          "package_name": "com.example.pr20_moldovanov"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0tsIBGO5nU0u_Cha1eyglMS8MdinhGgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
